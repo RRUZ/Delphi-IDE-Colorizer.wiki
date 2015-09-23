@@ -1,6 +1,6 @@
 ### Introduction ###
 
- If you are reading this is because you want test the Delphi IDE Colorizer (DIC). Currently the wizard was tested in Windows 7, 8.1 and 10 on Delphi XE2-XE8, 10. with JVCL, JCL, GExperts and CNWizards installed on the IDE and not conflicts are found so far.
+ If you are reading this is because you want test the Delphi IDE Colorizer (DIC). Currently the wizard was tested in Windows 7, 8.1 and 10 on [RAD Studio](http://www.embarcadero.com/products/rad-studio) XE2-XE8, 10. with JVCL, JCL, GExperts and CNWizards installed on the IDE and not conflicts are found so far.
 
  What I expect of this beta testing is found bugs, possible conflicts with third-party experts and components, add new suggested features and improve the overall performance of the Wizard.
 
@@ -10,11 +10,11 @@
 
 ### What is DIC? ###
 
- Delphi IDE Colorizer (DIC) is a RAD Studio Wizard which allows to customize the look and feel of the menus, popup menus, docked and floating windows and all the components included in the **workspace** of the IDE.
+ Delphi IDE Colorizer (DIC) is a _RAD Studio_ Wizard which allows to customize the look and feel of the menus, popup menus, docked and floating windows and all the components included in the **workspace** of the IDE.
 
-### Which versions of Delphi (RAD Studio) supports DIC? ###
+### Which versions of RAD Studio supports DIC? ###
 
- Currently DIC supports RAD Studio XE2-X8, 10 and Appmethod.
+ Currently DIC supports [RAD Studio](http://www.embarcadero.com/products/rad-studio) XE2-X8, 10 and Appmethod.
 
 ### DIC supports modify the syntax highlight colors? ###
 
@@ -25,6 +25,7 @@
  No, the aim of DIC is only change the appearance of the windows and components used by the IDE. and not interfere with the VCL or FMX components in design time. If any component in design time is modified in any way by the DIC Wizard this situation must be reported as a bug.
 
 ### DIC supports modify the non client area of the floating IDE windows? ###
+
   Yes, this option works with RAD Studio XE2 and above and uses the VCL Styles to do this task.
 
 ### DIC supports VCL Styles? ###
