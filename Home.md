@@ -4,7 +4,7 @@
 
  What I expect of this beta testing is found bugs, possible conflicts with third-party experts and components, add new suggested features and improve the overall performance of the Wizard.
 
-### FAQ ###
+# FAQ #
 
  This wiki describe the steps necessaries to use and test the Wizard.
 
