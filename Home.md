@@ -24,9 +24,6 @@
 
  No, the aim of DIC is only change the appearance of the windows and components used by the IDE. and not interfere with the VCL or FMX components in design time. If any component in design time (please read the *[Restrictions](#restrictions)* section) is modified in any way by the DIC Wizard this situation must be reported as a bug. 
  
-  *Update* : The design time drawn from some components can be affected. 
-
-
 ### DIC supports modify the non client area of the floating IDE windows? ###
 
   Yes, this option works with RAD Studio XE2 and above and uses the *VCL Styles* to do this task.
